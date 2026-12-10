@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-github-ci",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Inspect, dispatch and run work on the dsh-cloud-lab pipeline and the LAN PC bridge.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.2.3-alpha.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

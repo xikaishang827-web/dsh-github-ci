@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GitHub cloud CI">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#0b2a5b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#sky)"/>
+  <g fill="#ffffff">
+    <circle cx="25" cy="29" r="8.5"/>
+    <circle cx="37" cy="26" r="10.5"/>
+    <rect x="18" y="29" width="27" height="10" rx="5"/>
+  </g>
+  <path d="M24 43.5l5.2 5.2L40 37.5" fill="none" stroke="#7ee787" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

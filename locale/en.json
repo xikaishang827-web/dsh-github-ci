@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub cloud CI",
+    "description": "Read-only view of the dsh-cloud-lab pipeline: recent Actions runs, failed steps and log tails, self-hosted runner status, and the Pages deployment.",
+    "detail": "README.md"
+  }
+}

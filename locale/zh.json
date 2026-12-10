@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub 云端 CI",
+    "description": "只读查看 dsh-cloud-lab 的流水线：最近的 Actions 运行、失败步骤与日志尾部、自托管 runner 状态，以及 Pages 部署。",
+    "detail": "README.md"
+  }
+}
